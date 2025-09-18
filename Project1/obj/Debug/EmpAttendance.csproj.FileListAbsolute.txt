@@ -1,0 +1,2 @@
+C:\Users\User\OneDrive\Университет\Курс 2\ООП\Система учета сотрудников\EmpAttendance\Project1\Project1\obj\Debug\EmpAttendance.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Университет\Курс 2\ООП\Система учета сотрудников\EmpAttendance\Project1\Project1\obj\Debug\EmpAttendance.csproj.CoreCompileInputs.cache

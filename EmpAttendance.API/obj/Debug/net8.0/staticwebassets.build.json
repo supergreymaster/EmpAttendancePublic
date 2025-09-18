@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "hLar9BXbZzGqAWP5Wzvg1dst/4MBf0ZQirNLJNtTjxo=",
+  "Source": "EmpAttendance.API",
+  "BasePath": "_content/EmpAttendance.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
