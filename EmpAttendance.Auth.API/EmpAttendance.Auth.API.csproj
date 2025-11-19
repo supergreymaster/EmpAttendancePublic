@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EmpAttendance.Auth.Contracts\EmpAttendance.Auth.Contracts.csproj" />
+    <ProjectReference Include="..\EmpAttendance.Auth.Domain\EmpAttendance.Auth.Domain.csproj" />
+    <ProjectReference Include="..\EmpAttendance.Auth.Infrastructure\EmpAttendance.Auth.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

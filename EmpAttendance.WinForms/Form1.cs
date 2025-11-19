@@ -38,6 +38,7 @@ namespace EmpAttendance.WinForms
         private readonly HttpClient _httpClient = new HttpClient();
         public Form1()
         {
+
             InitializeComponent();
             _httpClient.BaseAddress = new Uri("https://localhost:7215/");
             treeViewNavigation.AfterSelect += treeViewNavigation_AfterSelect;

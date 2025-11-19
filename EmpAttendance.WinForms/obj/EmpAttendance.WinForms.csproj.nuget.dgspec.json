@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj": {}
+    "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj": {
+    "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj",
+        "projectUniqueName": "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj",
         "projectName": "EmpAttendance.Domain",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj",
+        "projectPath": "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\obj\\",
+        "outputPath": "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -48,7 +48,7 @@
           "dependencies": {
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[9.0.5, )"
+              "version": "[8.0.21, )"
             }
           },
           "imports": [
@@ -71,14 +71,14 @@
         }
       }
     },
-    "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj": {
+    "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj",
+        "projectUniqueName": "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj",
         "projectName": "EmpAttendance.WinForms",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj",
+        "projectPath": "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\EmpAttendance.WinForms.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\obj\\",
+        "outputPath": "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.WinForms\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -96,8 +96,8 @@
           "net8.0-windows7.0": {
             "targetAlias": "net8.0-windows",
             "projectReferences": {
-              "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj": {
-                "projectPath": "C:\\Users\\User\\OneDrive\\Университет\\Курс 2\\ООП\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj"
+              "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj": {
+                "projectPath": "D:\\Обучение\\university\\course3\\Визуальное программирование\\Система учета сотрудников\\EmpAttendance\\Project1\\EmpAttendance.Domain\\EmpAttendance.Domain.csproj"
               }
             }
           }
@@ -120,6 +120,10 @@
             "JsonConverter.Abstractions": {
               "target": "Package",
               "version": "[0.7.1, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.14.0, )"
             }
           },
           "imports": [

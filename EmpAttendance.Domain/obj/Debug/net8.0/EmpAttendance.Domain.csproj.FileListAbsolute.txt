@@ -10,3 +10,16 @@ C:\Users\User\OneDrive\Университет\Курс 2\ООП\Система �
 C:\Users\User\OneDrive\Университет\Курс 2\ООП\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\refint\EmpAttendance.Domain.dll
 C:\Users\User\OneDrive\Университет\Курс 2\ООП\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.pdb
 C:\Users\User\OneDrive\Университет\Курс 2\ООП\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\ref\EmpAttendance.Domain.dll
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\bin\Debug\net8.0\EmpAttendance.Domain.deps.json
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\bin\Debug\net8.0\EmpAttendance.Domain.dll
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\bin\Debug\net8.0\EmpAttendance.Domain.pdb
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.csproj.AssemblyReference.cache
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.AssemblyInfoInputs.cache
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.AssemblyInfo.cs
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.csproj.CoreCompileInputs.cache
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.sourcelink.json
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.dll
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\refint\EmpAttendance.Domain.dll
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\EmpAttendance.Domain.pdb
+D:\Обучение\university\course3\Визуальное программирование\Система учета сотрудников\EmpAttendance\Project1\EmpAttendance.Domain\obj\Debug\net8.0\ref\EmpAttendance.Domain.dll

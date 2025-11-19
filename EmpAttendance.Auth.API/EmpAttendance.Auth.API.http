@@ -1,0 +1,6 @@
+@EmpAttendance.Auth.API_HostAddress = http://localhost:5204
+
+GET {{EmpAttendance.Auth.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
